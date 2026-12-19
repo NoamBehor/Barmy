@@ -1,5 +1,5 @@
 -- ============================================================================
--- ברמי (Barmy) — Supabase PostgreSQL Schema, Strict 2-User RLS & Storage
+-- Barni — Supabase PostgreSQL Schema, Strict 2-User RLS & Storage
 -- ============================================================================
 
 CREATE EXTENSION IF NOT EXISTS pgcrypto;

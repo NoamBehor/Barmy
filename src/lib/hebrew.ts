@@ -77,25 +77,25 @@ export function formatPushMessage(
   switch (type) {
     case 'note':
       return {
-        title: 'ברמי 💌',
+        title: 'Barni 💌',
         body: `${nick} ${isHer ? 'השאירה' : 'השאיר'} לך פתק 💌`,
         url: '/',
       };
     case 'heart':
       return {
-        title: 'ברמי ❤️',
+        title: 'Barni ❤️',
         body: `${nick} ${isHer ? 'שלחה' : 'שלח'} לך לב ❤️`,
         url: '/hearts',
       };
     case 'letter':
       return {
-        title: 'ברמי ✉️',
+        title: 'Barni ✉️',
         body: `${nick} ${isHer ? 'כתבה' : 'כתב'} לך מכתב לרגע הנכון ✉️`,
         url: '/letters',
       };
     case 'letter_opened':
       return {
-        title: 'ברמי 💌',
+        title: 'Barni 💌',
         body: `${nick} ${isHer ? 'פתחה' : 'פתח'} את המכתב שלך 💌`,
         url: '/letters',
       };

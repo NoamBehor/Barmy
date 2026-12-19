@@ -1,5 +1,5 @@
 -- ============================================================================
--- ברמי (Barmy) — Idempotent Daily Questions Seed (1,460 Unique Questions)
+-- Barni — Idempotent Daily Questions Seed (1,460 Unique Questions)
 -- ============================================================================
 -- 365 romantic + 365 deep + 365 playful + 365 mixed = 1,460 unique questions
 -- Preserves existing sort_order 1..21 and all linked daily_question_answers.

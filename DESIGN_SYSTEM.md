@@ -1,4 +1,4 @@
-# ברמי (Barmy) — Adaptive Romantic Design System
+# Barni — Adaptive Romantic Design System
 
 > **Phase 1 Specification** · Hebrew-First (`lang="he"`, `dir="rtl"`) · Couples PWA · Adaptive `her` / `him` Themes
 
@@ -6,7 +6,7 @@
 
 ## 1. Brand & Aesthetic Direction
 
-**ברמי** is an intimate, editorial-romantic mobile-first PWA designed for two partners. Its visual identity balances tactile warmth—like handwritten love notes, wax-sealed cream envelopes, and slightly tilted Polaroid snapshots—with modern mobile clarity and silky Framer Motion transitions.
+**Barni** is an intimate, editorial-romantic mobile-first PWA designed for two partners. Its visual identity balances tactile warmth—like handwritten love notes, wax-sealed cream envelopes, and slightly tilted Polaroid snapshots—with modern mobile clarity and silky Framer Motion transitions.
 
 ### Viewport & Shell Framing
 - **Mobile-first full-bleed:** `100dvh` height, `viewport-fit=cover`, edge-to-edge bottom navigation with `env(safe-area-inset-bottom)` padding.

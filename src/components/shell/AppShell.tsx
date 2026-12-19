@@ -65,10 +65,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <div className="flex items-center gap-2">
             <Link
               href="/"
+              dir="ltr"
               className="font-serif text-2xl font-bold tracking-tight"
               style={{ color: 'var(--text-primary)' }}
             >
-              ברמי
+              Barni
             </Link>
             {isDemoMode && partnerProfile && (
               <button

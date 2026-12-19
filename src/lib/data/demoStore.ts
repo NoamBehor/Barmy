@@ -1,8 +1,8 @@
 import { createInitialDemoState } from '@/lib/data/demoSeed';
 import type { DemoState, HeartTapBroadcast } from '@/lib/data/types';
 
-const STORAGE_KEY = 'barmy_demo_state_v1';
-const CHANNEL_NAME = 'barmy-demo-sync';
+const STORAGE_KEY = 'barni_demo_state_v1';
+const CHANNEL_NAME = 'barni-demo-sync';
 
 export type DemoBroadcastMessage =
   | { type: 'state_updated'; senderTabId: string }

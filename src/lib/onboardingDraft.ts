@@ -12,7 +12,7 @@ export interface PendingOnboardingDraft {
   savedAt: number;
 }
 
-const DRAFT_KEY = 'barmy_pending_onboarding_v1';
+const DRAFT_KEY = 'barni_pending_onboarding_v1';
 const DRAFT_TTL_MS = 24 * 60 * 60 * 1000;
 
 export function saveOnboardingDraft(

@@ -1,4 +1,4 @@
-# ברמי (Barmy) — Phased Action Plan
+# Barni — Phased Action Plan
 
 > **Status:** Phases 1, 2 & 3 Complete ✅ (Demo Mode Ready + `tsc` & `next build` Verified)
 
@@ -8,7 +8,7 @@
 - [x] `DESIGN_SYSTEM.md` — Adaptive `her` (Soft Romantic Blush) & `him` (Sleek Warm Midnight & Burgundy) tokens, Hebrew typography (`Heebo`, `Frank Ruhl Libre`, `Rubik`), strict RTL logical CSS rules, and gender/nickname copy matrix.
 - [x] `ARCHITECTURE_SPEC.md` — Complete `supabase/schema.sql` with strict 2-user RLS, Storage buckets, Realtime Broadcast/Postgres Changes, VAPID Web Push API, Nominatim reverse-geocode proxy, and Local Demo Fallback architecture.
 - [x] `ACTION_PLAN.md` — Phased execution & verification checklist.
-- [x] **User Gate:** Approved with preferences (`ברמי`, Local Demo Mode boot first, mixed categorized decks, optional unlock date on Open When Letters).
+- [x] **User Gate:** Approved with preferences (`Barni`, Local Demo Mode boot first, mixed categorized decks, optional unlock date on Open When Letters).
 
 ---
 
@@ -17,7 +17,7 @@
 ### Milestone 2.1 — Project Bootstrap, PWA & Adaptive Theme Foundation
 - [x] Next.js App Router, TypeScript, Tailwind CSS v4, Lucide Icons, Framer Motion, `@supabase/supabase-js`, `@supabase/ssr`, and `web-push`.
 - [x] `src/app/layout.tsx` (`lang="he" dir="rtl"`, `Heebo` + `Frank Ruhl Libre` + `Rubik`, Apple PWA meta tags) & `src/app/globals.css` (`[data-theme="her"]` and `[data-theme="him"]`).
-- [x] PWA assets: `public/manifest.json` (`ברמי`), `public/sw.js`, and PNG icons (`192x192`, `512x512`, `maskable-512`, `apple-touch-icon` `180x180`).
+- [x] PWA assets: `public/manifest.json` (`Barni`), `public/sw.js`, and PNG icons (`192x192`, `512x512`, `maskable-512`, `apple-touch-icon` `180x180`).
 - [x] `AppShell` and 3-tab frosted `BottomNav` (**היום** / **אנחנו** / **משחקים**).
 
 ### Milestone 2.2 — Backend Schema, Data Layer & Demo Fallback

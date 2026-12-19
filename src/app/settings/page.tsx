@@ -146,7 +146,7 @@ export default function SettingsPage() {
       if (res.ok && data.mode === 'local') {
         if (typeof Notification !== 'undefined' && Notification.permission === 'granted') {
           const reg = await registerServiceWorker();
-          await reg?.showNotification('ברמי ✨', {
+          await reg?.showNotification('Barni ✨', {
             body: 'בדיקת התראה מקומית הצליחה 💌',
             dir: 'rtl',
             lang: 'he',
@@ -542,7 +542,7 @@ export default function SettingsPage() {
             <Share className="mt-0.5 h-4 w-4 shrink-0" style={{ color: 'var(--accent-primary)' }} />
             <span>
               ב-iPhone (Safari 16.4+) יש ללחוץ על <strong>שתף</strong> ←{' '}
-              <strong>הוסף למסך הבית</strong> ולפתוח את ברמי ממסך הבית כדי להפעיל התראות.
+              <strong>הוסף למסך הבית</strong> ולפתוח את Barni ממסך הבית כדי להפעיל התראות.
             </span>
           </div>
         )}

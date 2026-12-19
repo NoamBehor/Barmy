@@ -1,4 +1,4 @@
-/* ברמי (Barmy) Service Worker — Web Push (Android Chrome & iOS Safari 16.4+ PWA) */
+/* Barni Service Worker — Web Push (Android Chrome & iOS Safari 16.4+ PWA) */
 
 self.addEventListener('install', () => {
   self.skipWaiting();
@@ -11,7 +11,7 @@ self.addEventListener('activate', (event) => {
       .then((keys) =>
         Promise.all(
           keys
-            .filter((key) => key.startsWith('miamor-'))
+            .filter((key) => key.startsWith('miamor-') || key.startsWith('barmy-'))
             .map((key) => caches.delete(key))
         )
       )
@@ -24,10 +24,10 @@ self.addEventListener('push', (event) => {
   if (!event.data) return;
 
   let payload = {
-    title: 'ברמי 💌',
+    title: 'Barni 💌',
     body: 'התקבל עדכון חדש מהחצי השני שלך',
     url: '/',
-    tag: 'barmy-update',
+    tag: 'barni-update',
   };
 
   try {
@@ -56,7 +56,7 @@ self.addEventListener('push', (event) => {
       lang: 'he',
       icon: '/icons/icon-192.png',
       badge: '/icons/icon-192.png',
-      tag: payload.tag || 'barmy-update',
+      tag: payload.tag || 'barni-update',
       renotify: true,
       vibrate: [120, 60, 120],
       data: { url: payload.url || '/' },

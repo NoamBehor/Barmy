@@ -10,7 +10,7 @@ export async function POST() {
   const vapidPublic = process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY?.trim();
   const vapidPrivate = process.env.VAPID_PRIVATE_KEY?.trim();
   const vapidSubject =
-    process.env.VAPID_SUBJECT?.trim() || 'mailto:hello@barmy.app';
+    process.env.VAPID_SUBJECT?.trim() || 'mailto:hello@barni.app';
   const serviceRoleKey = process.env.SUPABASE_SERVICE_ROLE_KEY?.trim();
 
   if (!isSupabaseConfigured() || !vapidPublic || !vapidPrivate || !serviceRoleKey) {
@@ -48,10 +48,10 @@ export async function POST() {
     webpush.setVapidDetails(vapidSubject, vapidPublic, vapidPrivate);
 
     const payload = JSON.stringify({
-      title: 'ברמי ✨',
+      title: 'Barni ✨',
       body: 'התראות ה-Push פעילות ומוכנות לשימוש 💌',
       url: '/settings',
-      tag: 'barmy-test',
+      tag: 'barni-test',
     });
 
     let sent = 0;

@@ -1,4 +1,4 @@
-# ברמי (Barmy) — Technical Architecture & Backend Specification
+# Barni — Technical Architecture & Backend Specification
 
 > **Phase 1 Specification** · Next.js App Router · Supabase (Auth, Postgres RLS, Realtime, Storage) · Native Web Push (VAPID) · Vercel Free Tier
 
@@ -101,7 +101,7 @@ The entire database schema, security helper functions, 2-partner cap trigger, st
 
 ```sql
 -- ============================================================================
--- ברמי (Barmy) — Supabase PostgreSQL Schema, Strict 2-User RLS & Storage
+-- Barni — Supabase PostgreSQL Schema, Strict 2-User RLS & Storage
 -- ============================================================================
 
 CREATE EXTENSION IF NOT EXISTS pgcrypto;
@@ -839,7 +839,7 @@ npx web-push generate-vapid-keys
 | `SUPABASE_SERVICE_ROLE_KEY` | Server Only | Used inside `/api/push/notify` to read partner's `push_subscriptions` and prune `410 Gone` endpoints |
 | `NEXT_PUBLIC_VAPID_PUBLIC_KEY` | Client + Server | Base64URL VAPID public key for `pushManager.subscribe` |
 | `VAPID_PRIVATE_KEY` | Server Only | VAPID private key for `web-push` |
-| `VAPID_SUBJECT` | Server Only | e.g. `mailto:hello@barmy.app` |
+| `VAPID_SUBJECT` | Server Only | e.g. `mailto:hello@barni.app` |
 
 ### 6.2 API Route Contracts
 - **`POST /api/push/subscribe`:** Validates Supabase session (`supabase.auth.getUser()`), upserts `{ user_id, couple_id, endpoint, p256dh, auth, user_agent }` into `push_subscriptions`.
@@ -850,7 +850,7 @@ npx web-push generate-vapid-keys
   - Formats localized Hebrew payload using **partner's `partner_nickname` for the caller** and **caller's `gender_role`** (e.g., `"{nickname} השאירה לך פתק 💌"`).
   - Sends via `webpush.sendNotification(...)` and deletes any subscription returning HTTP `404` or `410`.
 - **`GET /api/geocode/reverse?lat=..&lng=..`:**
-  - Authenticated proxy calling `https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=...&lon=...&accept-language=he` with compliant `User-Agent: BarmyCouplesPWA/1.0`, returning `{ city }`.
+  - Authenticated proxy calling `https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=...&lon=...&accept-language=he` with compliant `User-Agent: BarniCouplesPWA/1.0`, returning `{ city }`.
 
 ### 6.3 Service Worker (`public/sw.js`) & iOS Safari 16.4+ Compliance
 - **`push` event:** Parses JSON `{ title, body, url, tag }`, shows notification with `dir: 'rtl'`, `lang: 'he'`, `icon: '/icons/icon-192.png'`, `badge: '/icons/icon-192.png'`.
@@ -873,9 +873,9 @@ npx web-push generate-vapid-keys
 ## 8. Local Demo / Fallback Mode Architecture
 
 When `NEXT_PUBLIC_SUPABASE_URL` or `NEXT_PUBLIC_SUPABASE_ANON_KEY` are absent (or set to placeholder values), `src/lib/data/repository.ts` automatically selects `demoRepo`:
-- **Persistence:** Hydrates a complete pre-seeded couple in `localStorage` (`barmy_demo_state_v1`):
+- **Persistence:** Hydrates a complete pre-seeded couple in `localStorage` (`barni_demo_state_v1`):
   - **נועה** (`her`, nickname for partner: `"אהובי"`, city: `"תל אביב"`)
   - **דניאל** (`him`, nickname for partner: `"יפה שלי"`, city: `"הרצליה"`)
   - Pre-seeded relationship start date, 3 Polaroid journal memories (including `"שנה ביחד"`), 2 Open When sealed envelopes, 1 sample drawing note, and 1 partner-answered Daily Question ready for the user to unlock!
-- **Cross-Tab Realtime Simulation:** Uses browser `BroadcastChannel('barmy-demo-sync')` so opening two browser tabs (one switched to `נועה` and one to `דניאל` in Settings) delivers **live floating hearts**, **Daily Question reveals**, and **This or That matches** in real time even before connecting Supabase.
+- **Cross-Tab Realtime Simulation:** Uses browser `BroadcastChannel('barni-demo-sync')` so opening two browser tabs (one switched to `נועה` and one to `דניאל` in Settings) delivers **live floating hearts**, **Daily Question reveals**, and **This or That matches** in real time even before connecting Supabase.
 - **Clear Banner:** Subtle non-intrusive indicator in Settings showing *"מצב הדגמה מקומי (ללא חיבור Supabase)"*.

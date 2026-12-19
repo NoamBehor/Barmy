@@ -24,17 +24,18 @@ const rubik = Rubik({
 });
 
 export const metadata: Metadata = {
-  title: 'ברמי',
+  title: 'Barni',
   description: 'המרחב הרומנטי הפרטי שלנו — פתקים, זיכרונות, שאלה יומית, לבבות ומשחקים.',
   manifest: '/manifest.json',
   openGraph: {
-    title: 'ברמי',
+    title: 'Barni',
+    siteName: 'Barni',
     description: 'המרחב הרומנטי הפרטי שלנו — פתקים, זיכרונות, שאלה יומית, לבבות ומשחקים.',
   },
   appleWebApp: {
     capable: true,
     statusBarStyle: 'default',
-    title: 'ברמי',
+    title: 'Barni',
   },
   icons: {
     icon: [
