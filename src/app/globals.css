@@ -1,0 +1,157 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="her"] {
+  color-scheme: light;
+  --bg-outer-backdrop: #F7E4EC;
+  --bg-canvas: #FDF1F5;
+  --bg-surface: #FFFFFF;
+  --bg-surface-subtle: #FFF7FA;
+  --bg-elevated: #FFFFFF;
+  --text-primary: #2D1F26;
+  --text-secondary: #6E5360;
+  --text-muted: #937684;
+  --accent-primary: #C95B84;
+  --accent-primary-hover: #B44870;
+  --accent-deep: #7A2B4C;
+  --accent-soft: rgba(201, 91, 132, 0.12);
+  --accent-on-primary: #FFFFFF;
+  --border-subtle: #F3D9E4;
+  --border-strong: #E4B7C9;
+  --shadow-card: 0 8px 28px -8px rgba(122, 43, 76, 0.10);
+  --shadow-floating: 0 12px 32px -6px rgba(122, 43, 76, 0.16);
+  --nav-bg: rgba(255, 255, 255, 0.88);
+  --nav-active: #C95B84;
+  --nav-inactive: #947684;
+  --burgundy-start: #7A2B4C;
+  --burgundy-end: #4E1930;
+  --burgundy-text: #FFF8FA;
+  --burgundy-muted: #F0CFD9;
+  --burgundy-highlight: #F9D8C8;
+  --burgundy-glass: rgba(255, 255, 255, 0.10);
+  --burgundy-glass-border: rgba(255, 255, 255, 0.18);
+  --envelope-paper: #FFF9F5;
+  --envelope-flap: #F6E6E0;
+  --envelope-border: #E8D5CF;
+  --envelope-badge-bg: #F5E8E3;
+  --envelope-ink: #381F29;
+  --wax-seal: #C95B84;
+  --polaroid-bg: #FFFFFF;
+  --polaroid-ink: #2D1F26;
+  --paper-frame-bg: #FFF9FB;
+  --paper-frame-border: #F0D5E0;
+  --success: #2E7D5B;
+  --warning: #C27A2C;
+  --danger: #C62828;
+}
+
+[data-theme="him"] {
+  color-scheme: light;
+  --bg-outer-backdrop: #DCEBF7;
+  --bg-canvas: #EEF6FC;
+  --bg-surface: #FFFFFF;
+  --bg-surface-subtle: #F7FBFF;
+  --bg-elevated: #FFFFFF;
+  --text-primary: #1A2B3C;
+  --text-secondary: #4D657A;
+  --text-muted: #6C8296;
+  --accent-primary: #2F6F9F;
+  --accent-primary-hover: #255A82;
+  --accent-deep: #1E4768;
+  --accent-soft: rgba(47, 111, 159, 0.12);
+  --accent-on-primary: #FFFFFF;
+  --border-subtle: #D4E6F5;
+  --border-strong: #A9CBE6;
+  --shadow-card: 0 8px 28px -8px rgba(30, 71, 104, 0.10);
+  --shadow-floating: 0 12px 32px -6px rgba(30, 71, 104, 0.16);
+  --nav-bg: rgba(255, 255, 255, 0.88);
+  --nav-active: #2F6F9F;
+  --nav-inactive: #6C8296;
+  --burgundy-start: #26567C;
+  --burgundy-end: #173854;
+  --burgundy-text: #F7FBFF;
+  --burgundy-muted: #C6DCF0;
+  --burgundy-highlight: #B8DEFA;
+  --burgundy-glass: rgba(255, 255, 255, 0.10);
+  --burgundy-glass-border: rgba(255, 255, 255, 0.18);
+  --envelope-paper: #FBF9F5;
+  --envelope-flap: #EAF1F7;
+  --envelope-border: #CFE0EE;
+  --envelope-badge-bg: #E5EFF8;
+  --envelope-ink: #1A2B3C;
+  --wax-seal: #2F6F9F;
+  --polaroid-bg: #FFFFFF;
+  --polaroid-ink: #1A2B3C;
+  --paper-frame-bg: #F7FBFF;
+  --paper-frame-border: #D4E6F5;
+  --success: #2E7D5B;
+  --warning: #C27A2C;
+  --danger: #C62828;
+}
+
+@theme inline {
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-surface-subtle: var(--bg-surface-subtle);
+  --color-elevated: var(--bg-elevated);
+  --color-ink: var(--text-primary);
+  --color-ink-secondary: var(--text-secondary);
+  --color-ink-muted: var(--text-muted);
+  --color-accent: var(--accent-primary);
+  --color-accent-hover: var(--accent-primary-hover);
+  --color-accent-deep: var(--accent-deep);
+  --color-accent-soft: var(--accent-soft);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
+  --font-sans: var(--font-heebo), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-frank-ruhl), Georgia, serif;
+  --font-rounded: var(--font-rubik), var(--font-heebo), sans-serif;
+}
+
+html,
+body {
+  background-color: var(--bg-outer-backdrop);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overscroll-behavior-y: contain;
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1,
+h2 {
+  text-wrap: balance;
+}
+
+.app-canvas {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+}
+
+.surface-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+}
+
+.burgundy-surface {
+  background: linear-gradient(155deg, var(--burgundy-start) 0%, var(--burgundy-end) 100%);
+  color: var(--burgundy-text);
+  box-shadow: var(--shadow-floating);
+}
+
+.envelope-paper {
+  background-color: var(--envelope-paper);
+  color: var(--envelope-ink);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
