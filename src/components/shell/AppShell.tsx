@@ -68,7 +68,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               className="font-serif text-2xl font-bold tracking-tight"
               style={{ color: 'var(--text-primary)' }}
             >
-              מיאמור
+              ברמי
             </Link>
             {isDemoMode && partnerProfile && (
               <button

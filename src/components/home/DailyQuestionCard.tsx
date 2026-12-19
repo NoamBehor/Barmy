@@ -90,7 +90,7 @@ export function DailyQuestionCard() {
           : 'התשובה שלך נשמרה בפרטיות 🔒'
       );
     } catch (err: unknown) {
-      console.error('[MiAmor] DailyQuestion submit error:', err);
+      console.error('[Barmy] DailyQuestion submit error:', err);
       const pgErr = err as { code?: string; message?: string };
       const code = pgErr?.code ?? '';
       const msg = pgErr?.message ?? '';

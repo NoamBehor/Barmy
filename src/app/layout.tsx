@@ -24,13 +24,17 @@ const rubik = Rubik({
 });
 
 export const metadata: Metadata = {
-  title: 'מיאמור',
+  title: 'ברמי',
   description: 'המרחב הרומנטי הפרטי שלנו — פתקים, זיכרונות, שאלה יומית, לבבות ומשחקים.',
   manifest: '/manifest.json',
+  openGraph: {
+    title: 'ברמי',
+    description: 'המרחב הרומנטי הפרטי שלנו — פתקים, זיכרונות, שאלה יומית, לבבות ומשחקים.',
+  },
   appleWebApp: {
     capable: true,
     statusBarStyle: 'default',
-    title: 'מיאמור',
+    title: 'ברמי',
   },
   icons: {
     icon: [

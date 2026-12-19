@@ -658,7 +658,7 @@ export async function saveSupabaseDailyAnswer(
     { onConflict: 'couple_id,question_date,question_id,user_id' }
   );
   if (error) {
-    console.error('[MiAmor] saveSupabaseDailyAnswer failed:', {
+    console.error('[Barmy] saveSupabaseDailyAnswer failed:', {
       code: error.code,
       message: error.message,
       details: error.details,

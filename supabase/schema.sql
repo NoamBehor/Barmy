@@ -1,5 +1,5 @@
 -- ============================================================================
--- מיאמור (MiAmor) — Supabase PostgreSQL Schema, Strict 2-User RLS & Storage
+-- ברמי (Barmy) — Supabase PostgreSQL Schema, Strict 2-User RLS & Storage
 -- ============================================================================
 
 CREATE EXTENSION IF NOT EXISTS pgcrypto;

@@ -1,21 +1,33 @@
-/* מיאמור (MiAmor) Service Worker — Web Push (Android Chrome & iOS Safari 16.4+ PWA) */
+/* ברמי (Barmy) Service Worker — Web Push (Android Chrome & iOS Safari 16.4+ PWA) */
 
 self.addEventListener('install', () => {
   self.skipWaiting();
 });
 
 self.addEventListener('activate', (event) => {
-  event.waitUntil(self.clients.claim());
+  event.waitUntil(
+    caches
+      .keys()
+      .then((keys) =>
+        Promise.all(
+          keys
+            .filter((key) => key.startsWith('miamor-'))
+            .map((key) => caches.delete(key))
+        )
+      )
+      .catch(() => undefined)
+      .then(() => self.clients.claim())
+  );
 });
 
 self.addEventListener('push', (event) => {
   if (!event.data) return;
 
   let payload = {
-    title: 'מיאמור 💌',
+    title: 'ברמי 💌',
     body: 'התקבל עדכון חדש מהחצי השני שלך',
     url: '/',
-    tag: 'miamor-update',
+    tag: 'barmy-update',
   };
 
   try {
@@ -44,7 +56,7 @@ self.addEventListener('push', (event) => {
       lang: 'he',
       icon: '/icons/icon-192.png',
       badge: '/icons/icon-192.png',
-      tag: payload.tag || 'miamor-update',
+      tag: payload.tag || 'barmy-update',
       renotify: true,
       vibrate: [120, 60, 120],
       data: { url: payload.url || '/' },

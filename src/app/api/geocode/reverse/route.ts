@@ -48,7 +48,7 @@ export async function GET(req: NextRequest) {
 
     const res = await fetch(nominatimUrl.toString(), {
       headers: {
-        'User-Agent': 'MiAmorCouplesPWA/1.0 (https://miamor.app)',
+        'User-Agent': 'BarmyCouplesPWA/1.0 (https://barmy.app)',
       },
       signal: AbortSignal.timeout(6000),
       next: { revalidate: 300 },

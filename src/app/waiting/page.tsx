@@ -119,13 +119,13 @@ export default function WaitingRoomPage() {
     if (!url) return;
     const shareText = g(
       myRole,
-      `בוא נתחבר במיאמור ❤️ קוד ההזמנה שלנו: ${inviteCode}`,
-      `בואי נתחבר במיאמור ❤️ קוד ההזמנה שלנו: ${inviteCode}`
+      `בוא נתחבר בברמי ❤️ קוד ההזמנה שלנו: ${inviteCode}`,
+      `בואי נתחבר בברמי ❤️ קוד ההזמנה שלנו: ${inviteCode}`
     );
     if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
       try {
         await navigator.share({
-          title: 'מיאמור ❤️',
+          title: 'ברמי ❤️',
           text: shareText,
           url,
         });
@@ -146,7 +146,7 @@ export default function WaitingRoomPage() {
             className="font-serif text-xl font-bold"
             style={{ color: 'var(--accent-primary)' }}
           >
-            מיאמור
+            ברמי
           </p>
           <p className="mt-0.5 text-xs" style={{ color: 'var(--text-muted)' }}>
             חדר המתנה פרטי

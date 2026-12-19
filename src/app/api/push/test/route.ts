@@ -10,7 +10,7 @@ export async function POST() {
   const vapidPublic = process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY?.trim();
   const vapidPrivate = process.env.VAPID_PRIVATE_KEY?.trim();
   const vapidSubject =
-    process.env.VAPID_SUBJECT?.trim() || 'mailto:hello@miamor.app';
+    process.env.VAPID_SUBJECT?.trim() || 'mailto:hello@barmy.app';
   const serviceRoleKey = process.env.SUPABASE_SERVICE_ROLE_KEY?.trim();
 
   if (!isSupabaseConfigured() || !vapidPublic || !vapidPrivate || !serviceRoleKey) {
@@ -48,10 +48,10 @@ export async function POST() {
     webpush.setVapidDetails(vapidSubject, vapidPublic, vapidPrivate);
 
     const payload = JSON.stringify({
-      title: 'מיאמור ✨',
+      title: 'ברמי ✨',
       body: 'התראות ה-Push פעילות ומוכנות לשימוש 💌',
       url: '/settings',
-      tag: 'miamor-test',
+      tag: 'barmy-test',
     });
 
     let sent = 0;

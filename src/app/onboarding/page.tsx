@@ -294,7 +294,7 @@ export default function OnboardingPage() {
           avatarDataUrl: avatarPreview,
         });
         clearOnboardingDraft();
-        showToast(isDemoMode ? 'ברוכים הבאים למיאמור ❤️' : 'קוד ההזמנה הזוגי נוצר! 💌');
+        showToast(isDemoMode ? 'ברוכים הבאים לברמי ❤️' : 'קוד ההזמנה הזוגי נוצר! 💌');
         router.replace(isDemoMode ? '/' : '/waiting');
       } catch (err: unknown) {
         showToast(translateAuthErrorHe(err));
@@ -453,7 +453,7 @@ export default function OnboardingPage() {
         >
           <Heart className="h-7 w-7 fill-current" />
         </div>
-        <h1 className="font-serif text-3xl font-bold">מיאמור</h1>
+        <h1 className="font-serif text-3xl font-bold">ברמי</h1>
         <p className="mt-1 text-xs" style={{ color: 'var(--text-secondary)' }}>
           המרחב הפרטי והרומנטי של שניכם
         </p>
@@ -1091,7 +1091,7 @@ export default function OnboardingPage() {
             {submitting
               ? 'מתחבר לזוגיות…'
               : authenticated || isDemoMode
-              ? 'הצטרפות וכניסה למיאמור ❤️'
+              ? 'הצטרפות וכניסה לברמי ❤️'
               : 'המשך להצטרפות ←'}
           </button>
         </form>
@@ -1256,7 +1256,7 @@ export default function OnboardingPage() {
             ) : view === 'creator-auth' ? (
               <span>סיום ויצירת קוד הזמנה 💌</span>
             ) : (
-              <span>סיום והצטרפות למיאמור ❤️</span>
+              <span>סיום והצטרפות לברמי ❤️</span>
             )}
           </button>
         </form>
@@ -1284,7 +1284,7 @@ export default function OnboardingPage() {
           </div>
 
           <div className="text-center">
-            <h2 className="font-serif text-xl font-bold">התחברות למיאמור</h2>
+            <h2 className="font-serif text-xl font-bold">התחברות לברמי</h2>
             <p className="mt-0.5 text-xs" style={{ color: 'var(--text-secondary)' }}>
               הזינו אימייל וסיסמה כדי לחזור למרחב הזוגי שלכם
             </p>

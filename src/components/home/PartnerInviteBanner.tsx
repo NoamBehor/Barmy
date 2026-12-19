@@ -27,14 +27,14 @@ export function PartnerInviteBanner() {
   async function handleShare() {
     const shareText = g(
       myRole,
-      `בוא נתחבר במיאמור ❤️ קוד ההזמנה שלנו: ${inviteCode}`,
-      `בואי נתחבר במיאמור ❤️ קוד ההזמנה שלנו: ${inviteCode}`
+      `בוא נתחבר בברמי ❤️ קוד ההזמנה שלנו: ${inviteCode}`,
+      `בואי נתחבר בברמי ❤️ קוד ההזמנה שלנו: ${inviteCode}`
     );
     const inviteUrl = `${window.location.origin}/onboarding?invite=${inviteCode}`;
     if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
       try {
         await navigator.share({
-          title: 'מיאמור ❤️',
+          title: 'ברמי ❤️',
           text: shareText,
           url: inviteUrl,
         });
