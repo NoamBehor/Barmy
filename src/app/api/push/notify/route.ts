@@ -48,7 +48,8 @@ export async function POST(req: NextRequest) {
     const safeUrl =
       typeof body.url === 'string' &&
       body.url.startsWith('/') &&
-      !body.url.startsWith('//')
+      !body.url.startsWith('//') &&
+      !body.url.startsWith('/\\')
         ? body.url
         : undefined;
 
@@ -144,6 +145,7 @@ export async function POST(req: NextRequest) {
       body: message.body,
       url: safeUrl || message.url,
       tag: `barni-${type}`,
+      timestamp: Date.now(),
     });
 
     let sent = 0;

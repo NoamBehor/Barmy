@@ -77,38 +77,38 @@ export function formatPushMessage(
   switch (type) {
     case 'note':
       return {
-        title: 'Barni 💌',
+        title: 'פתק חדש',
         body: `${nick} ${isHer ? 'השאירה' : 'השאיר'} לך פתק 💌`,
         url: '/',
       };
     case 'heart':
       return {
-        title: 'Barni ❤️',
+        title: 'לב חדש',
         body: `${nick} ${isHer ? 'שלחה' : 'שלח'} לך לב ❤️`,
         url: '/hearts',
       };
     case 'letter':
       return {
-        title: 'Barni ✉️',
+        title: 'מכתב חדש',
         body: `${nick} ${isHer ? 'כתבה' : 'כתב'} לך מכתב לרגע הנכון ✉️`,
         url: '/letters',
       };
     case 'letter_opened':
       return {
-        title: 'Barni 💌',
+        title: 'מכתב נפתח',
         body: `${nick} ${isHer ? 'פתחה' : 'פתח'} את המכתב שלך 💌`,
         url: '/letters',
       };
     case 'daily_question':
       return {
-        title: 'השאלה היומית 🔒',
-        body: `${nick} כבר ${isHer ? 'ענתה' : 'ענה'} לשאלה היומית — התור שלך!`,
+        title: 'שאלה יומית',
+        body: `${nick} כבר ${isHer ? 'ענתה' : 'ענה'} לשאלה היומית — התור שלך 🔒`,
         url: '/',
       };
     case 'quiz':
       return {
-        title: 'חידון זוגי 🎯',
-        body: `${nick} ${isHer ? 'יצרה' : 'יצר'} עבורך שאלה חדשה בחידון!`,
+        title: 'חידון זוגי',
+        body: `${nick} ${isHer ? 'יצרה' : 'יצר'} עבורך שאלה חדשה בחידון 🎯`,
         url: '/games',
       };
   }

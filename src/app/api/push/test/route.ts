@@ -48,10 +48,11 @@ export async function POST() {
     webpush.setVapidDetails(vapidSubject, vapidPublic, vapidPrivate);
 
     const payload = JSON.stringify({
-      title: 'Barni ✨',
-      body: 'התראות ה-Push פעילות ומוכנות לשימוש 💌',
+      title: 'התראת בדיקה',
+      body: 'התראות ה-Push פעילות ומוכנות לשימוש ✨',
       url: '/settings',
       tag: 'barni-test',
+      timestamp: Date.now(),
     });
 
     let sent = 0;

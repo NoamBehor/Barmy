@@ -146,11 +146,14 @@ export default function SettingsPage() {
       if (res.ok && data.mode === 'local') {
         if (typeof Notification !== 'undefined' && Notification.permission === 'granted') {
           const reg = await registerServiceWorker();
-          await reg?.showNotification('Barni ✨', {
-            body: 'בדיקת התראה מקומית הצליחה 💌',
+          await reg?.showNotification('התראת בדיקה', {
+            body: 'בדיקת התראה מקומית הצליחה ✨',
             dir: 'rtl',
             lang: 'he',
             icon: '/icons/icon-192.png',
+            badge: '/icons/badge-heart-96.png',
+            tag: 'barni-test',
+            data: { url: '/settings' },
           });
           showToast('נשלחה התראת בדיקה מקומית 🔔');
         } else {
